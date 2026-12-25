@@ -51,3 +51,10 @@ Listings worth submitting, in the pattern used for the Espresso release:
 - Detox's own ecosystem docs, if they accept third-party reporters.
 
 Do not refile anywhere that has already closed a Qualflare submission.
+
+## The component list
+
+The release workflow writes a list of the libraries that ship with the version. Nothing is published
+if that fails. Afterwards it puts the list (`*.cdx.json`) on the GitHub release, and creates that
+release from this version's part of `CHANGELOG.md` if there is none yet. So don't run
+`gh release create` by hand; change the notes with `gh release edit vX.Y.Z --notes-file <file>`.
