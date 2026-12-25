@@ -63,13 +63,13 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/node": "^18.19.50",
+    "@types/node": "^20.19.0",
     "eslint": "^10.9.1",
     "prettier": "^3.3.3",
     "tsup": "^8.2.4",
     "typescript": "^5.6.2",
     "typescript-eslint": "^8.5.0",
-    "vitest": "^3.2.0",
+    "vitest": "^4.1.11",
     "jest": "^30.5.1"
   },
   "scripts": {
