@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Development only: updated the libraries this repository installs to build and
+  test itself, to pick up their security fixes. Nothing changes in the published
+  package or in the versions of Detox and Jest you can use it with.
+
 ## 0.1.0 — 2026-09-27
 
 Initial release.
