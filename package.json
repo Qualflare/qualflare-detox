@@ -84,5 +84,10 @@
     "test:e2e": "node -e \"require('node:fs').rmSync('e2e-results',{recursive:true,force:true})\" && DETOX_CONFIG_SNAPSHOT_PATH=\"$(node e2e/make-session-snapshot.mjs ios.simulator)\" jest --config e2e/jest.config.cjs",
     "verify:e2e": "node e2e/verify-report.mjs",
     "e2e": "npm run test:e2e && npm run verify:e2e"
+  },
+  "overrides": {
+    "glob@^10.4.1": "^15.0.14",
+    "glob@^13.0.6": "^15.0.14",
+    "minimatch@^10.2.2": "^11.0.25"
   }
 }
