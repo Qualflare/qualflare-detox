@@ -1,0 +1,33 @@
+# One pull request a month for the libraries and one for the workflow steps, and only for versions
+# that have been out for a week. Security fixes don't wait for this: they come as soon as they exist.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    commit-message:
+      prefix: "chore"
+    # No new major versions: they need a decision, not a monthly proposal. Dependabot doesn't apply
+    # this to security fixes.
+    ignore:
+      - dependency-name: "*"
+        update-types:
+          - version-update:semver-major
+    groups:
+      libraries:
+        patterns: ["*"]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    commit-message:
+      prefix: "chore"
+    groups:
+      actions:
+        patterns: ["*"]
